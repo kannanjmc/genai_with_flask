@@ -1,0 +1,47 @@
+GenAI Document Assistant - Sample Document
+
+This is a sample document for testing the GenAI Document Assistant system.
+
+## Overview
+The GenAI Document Assistant is a sophisticated system that uses Retrieval-Augmented Generation (RAG) with agent-based reasoning for intelligent document analysis.
+
+## Key Features
+- Multi-format document ingestion (PDF, TXT, CSV, Excel, JSON, YAML)
+- Semantic search using vector embeddings
+- Context-aware responses using RAG pipeline
+- Agent-based reasoning with multiple AI agents
+- Input/output validation and guardrails
+
+## Architecture
+The system follows a 9-step architecture:
+1. Project foundation setup
+2. User interaction layer design
+3. Document ingestion implementation
+4. Text chunking for semantic search
+5. Vector-based knowledge store
+6. Intelligent document retrieval
+7. RAG pipeline development
+8. Agent-based reasoning implementation
+9. Reliability and safety controls
+
+## Technology Stack
+- FastAPI for REST API
+- Google Gemini API for LLM
+- ChromaDB for vector storage
+- LangChain for RAG framework
+- Streamlit for web interface
+
+## Usage
+Users can upload documents and ask questions about them. The system retrieves relevant context and generates accurate, context-aware responses.
+
+## Benefits
+- Improved accuracy through context retrieval
+- Reduced hallucinations with guardrails
+- Multi-step reasoning with agents
+- Scalable architecture for production
+
+## Example Questions
+- What are the key features of the GenAI Document Assistant?
+- How does the RAG pipeline work?
+- What technologies are used in this system?
+- What are the benefits of using this assistant?
